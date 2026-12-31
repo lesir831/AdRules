@@ -1,6 +1,6 @@
 {
-  "input_rule_count": 234158,
-  "output_rule_count": 234158,
+  "input_rule_count": 234310,
+  "output_rule_count": 234310,
   "allowlist": [
     "ad.zijieapi.com",
     "polaris5-normal-hl.zijieapi.com"
@@ -26,8 +26,8 @@
     }
   ],
   "upstream_repository": "Cats-Team/AdRules",
-  "upstream_sha": "a8f7ccd5d8bb38018c07c3e9f78aad456c6e36bc",
+  "upstream_sha": "b87cb752ce0989ba9c298870671e523cf1c72fdf",
   "source_sha": "8c604904ecebb155f889758f5a1a0b6dd97a632f",
-  "upstream_sha256": "28b65bafdb4aa1f9c87ecd044066efead78165f4f1e46e23e7c9b3b5bc442607",
-  "output_sha256": "9c19db0dfcbd788c4f599a609dbbda27233c3055db9be30c11b16b499eddb199"
+  "upstream_sha256": "7979e2983c4dadc1a328e91d1a99ee4d9c518d4e28634fe42662a07f1acf092a",
+  "output_sha256": "a27f6c56b4f4b2c97c2d849de2838a69e681a367cbb45d5cb41e82b6f6bda5ca"
 }
